@@ -1,0 +1,21 @@
+{
+  "contacts": [
+    { "id": "c1", "name": "Ayşe Demir", "email": "ayse@example-clinic.test", "company": "Demir Dental Clinic", "phone": "+90 555 000 0001" },
+    { "id": "c2", "name": "John Carter", "email": "john@example-plumbing.test", "company": "Carter Plumbing", "phone": "+1 555 000 0002" },
+    { "id": "c3", "name": "Maria Lopez", "email": "maria@example-salon.test", "company": "Lopez Hair Studio", "phone": "+34 555 000 0003" },
+    { "id": "c4", "name": "Emre Kaya", "email": "emre@example-gym.test", "company": "Kaya Fitness", "phone": "+90 555 000 0004" }
+  ],
+  "deals": [
+    { "id": "d1", "contactId": "c1", "name": "Website redesign", "stage": "proposal", "amount": 4200, "currency": "USD", "closeDate": "2027-01-15" },
+    { "id": "d2", "contactId": "c2", "name": "Monthly maintenance plan", "stage": "won", "amount": 300, "currency": "USD", "closeDate": "2026-11-30" },
+    { "id": "d3", "contactId": "c3", "name": "Booking system setup", "stage": "negotiation", "amount": 1800, "currency": "USD", "closeDate": "2027-01-05" },
+    { "id": "d4", "contactId": "c4", "name": "Member app", "stage": "lost", "amount": 6500, "currency": "USD", "closeDate": "2026-10-20" }
+  ],
+  "notes": [
+    { "id": "n1", "contactId": "c1", "date": "2026-12-18", "text": "Asked for a quote including appointment booking. Wants to decide before January." },
+    { "id": "n2", "contactId": "c1", "date": "2026-12-10", "text": "First call. Current site is slow on mobile." },
+    { "id": "n3", "contactId": "c3", "date": "2026-12-20", "text": "Concerned about the setup price. Asked if payment can be split in two." },
+    { "id": "n4", "contactId": "c4", "date": "2026-10-18", "text": "Chose a cheaper competitor. Open to talking again in spring." },
+    { "id": "n5", "contactId": "c2", "date": "2026-12-01", "text": "Happy with the service. Mentioned a friend who might need a similar plan." }
+  ]
+}
